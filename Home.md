@@ -3,6 +3,7 @@
 1. [How to install the extension in chrome (for first time users)](https://www.youtube.com/watch?v=cnG9MnIIfjw)
 2. How to update the extension to the latest version (existing users)
 3. How to report a bug
+4. Fix - Extension not working in `Chrome Incognito`
 
 
 ##Developers/Contributors :
