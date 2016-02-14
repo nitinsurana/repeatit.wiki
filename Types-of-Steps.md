@@ -16,7 +16,7 @@ Used for contenteditable=true which are using the redactor plugin.
 Any clickable element.
 
 ###4. value (optional)
-This attribute together with action is used to specify the value which will be set in HTML input[type=text] elements or contenteditable divs using redactor plugin.
+This attribute together with action is used to specify the value which will be set in element located by the selector.
 
 ###5. type (optional, default blank, only one possible value `recipe`)
 It is used to inject other recipes at a particular index in the steps to be executed.
