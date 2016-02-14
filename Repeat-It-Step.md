@@ -1,6 +1,6 @@
 ##A step comprises of the following attributes - 
 
-###1. selector 
+###1. selector (required, optional if `type` is specified)
 This is used to find the necessary element.
 
 ###2. wait (optional, default = `20` //10 seconds)
@@ -14,3 +14,11 @@ Used for input[type=text] HTML elements.
 Used for contenteditable=true which are using the redactor plugin.
 ##### click
 Any clickable element.
+
+###4. type (optional, default blank, only one possible value `recipe`)
+It is used to inject other recipes at a particular index in the steps to be executed.
+If specified, `recipeId` should also be specified pointing to the recipe which is to be injected
+>NOTE - For injected recipes `stop` is never called.
+
+###5. recipeId (optional, required if `type=recipe` is used)
+It is used together with `type` attribute to inject other recipes at a particular index in the steps.
