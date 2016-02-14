@@ -8,11 +8,11 @@ Wait is how many seconds a step selector has to be checked for before failing th
 >CATCH - RepeatIt finds elements every 500ms, hence the wait for 10 seconds, has to be specified as 20.
 
 ###3. action (optional, default `click`);
-##### input
+- **input** <br>
 Used for input[type=text] HTML elements.
-##### redactor
+- **redactor** <br>
 Used for contenteditable=true which are using the redactor plugin.
-##### click
+- **click**<br>
 Any clickable element.
 
 ###4. type (optional, default blank, only one possible value `recipe`)
