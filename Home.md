@@ -10,4 +10,4 @@
 1. How to create a Recipe
 2. RecipePlayer Function
 3. [Recipe Class](https://github.com/nitinsurana/repeatit/wiki/Recipe-Class)
-4. Types of Steps
+4. [Types of Steps](https://github.com/nitinsurana/repeatit/wiki/Types-of-Steps)
