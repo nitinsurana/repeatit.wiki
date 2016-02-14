@@ -15,10 +15,13 @@ Used for contenteditable=true which are using the redactor plugin.
 - **click**<br>
 Any clickable element.
 
-###4. type (optional, default blank, only one possible value `recipe`)
+###4. value (optional)
+This attribute together with action is used to specify the value which will be set in HTML input[type=text] elements or contenteditable divs using redactor plugin.
+
+###5. type (optional, default blank, only one possible value `recipe`)
 It is used to inject other recipes at a particular index in the steps to be executed.
 If specified, `recipeId` should also be specified pointing to the recipe which is to be injected
 >NOTE - For injected recipes `stop` is never called.
 
-###5. recipeId (optional, required if `type=recipe` is used)
+###6. recipeId (optional, required if `type=recipe` is used)
 It is used together with `type` attribute to inject other recipes at a particular index in the steps.
