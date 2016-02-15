@@ -14,6 +14,15 @@ Used for input[type=text] HTML elements.
 Used for contenteditable=true which are using the redactor plugin.
 - **click**<br>
 Any clickable element.
+- **function**<br>
+This is the most powerful of all. This function will be passed jQuery element for the given selector as `this` for the invocation. This can be used to handle actions which the core api doesn't yet support, like triggering focusout.
+For e.g.
+```
+selector: '.text-drop-down-input:eq(0)',
+action: function () {
+   this.val('Choice 1').trigger('focusout');
+}
+```
 
 ###4. value (optional)
 This attribute together with action is used to specify the value which will be set in element located by the selector.
@@ -25,3 +34,4 @@ If specified, `recipeId` should also be specified pointing to the recipe which i
 
 ###6. recipeId (optional, required if `type=recipe` is used)
 It is used together with `type` attribute to inject other recipes at a particular index in the steps.
+
