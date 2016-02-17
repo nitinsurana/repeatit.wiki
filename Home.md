@@ -8,7 +8,7 @@
 
 ##Developers/Contributors :
 
-1. How to create a Recipe
+1. [How to create a Recipe](https://github.com/nitinsurana/repeatit/wiki/How-to-create-a-new-Recipe)
 2. RecipePlayer Function
 3. [Recipe Class](https://github.com/nitinsurana/repeatit/wiki/Recipe-Class)
 4. [Types of Steps](https://github.com/nitinsurana/repeatit/wiki/Types-of-Steps)
