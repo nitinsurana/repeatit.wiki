@@ -1,7 +1,7 @@
 0. Run `gulp dev` task
 1. Create a new Recipe.js file (for e.g. MyNewRecipe.js)
 2. Create a new entry in the array defined in recipes.json for this new recipe.
-3. If the extensions is not already installed, please see the video on how to install (source-code).
+3. If the extensions is not already installed, please see the [video on how to install (source-code)](https://www.youtube.com/watch?v=cnG9MnIIfjw).
 4. Click on "background page" in chrome://extensions and clear all stored recipes by executing
 `chrome.storage.sync.clear()`
 5. Click on "Reload" to reload the extension
