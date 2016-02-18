@@ -1,9 +1,10 @@
 0. Run `gulp dev` task
 1. Create a new Recipe.js file (for e.g. MyNewRecipe.js)
 2. Create a new entry in the array defined in recipes.json for this new recipe.
-3. Click on "background page" in chrome://extensions and clear all stored recipes by executing
+3. If the extensions is not already installed, please see the video on how to install (source-code).
+4. Click on "background page" in chrome://extensions and clear all stored recipes by executing
 `chrome.storage.sync.clear()`
-4. Click on "Reload" to reload the extension
-5. You should now see the new recipe in recipes list.
+5. Click on "Reload" to reload the extension
+6. You should now see the new recipe in recipes list.
 
->NOTE - Make sure the `id` of the new entry matches with the global namespace of the recipe. For e.g. window.recipe.myNewRecipe should always have `id = myNewRecipe`
+>NOTE - Make sure the `id` of the new entry matches with the global namespace of the recipe. For e.g. window.recipe.myNewRecipe should always have `"id" :"myNewRecipe"` in `recipes.json`
