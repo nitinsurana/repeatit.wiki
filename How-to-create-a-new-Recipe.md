@@ -1,6 +1,6 @@
 0. `cd` to the project folder in console/terminal
 0. Execute `gulp dev` command
-1. Create a new Recipe.js file (for e.g. MyNewRecipe.js)
+1. Create a new *Recipe.js* file (for e.g. *_MyNewRecipe.js_*)
   - _It is mandatory for the recipe file name to end with `Recipe` word._
 2. Create a new entry in the array defined in recipes.json for this new recipe.
   - _Make sure the `id` of the new entry matches with the global namespace of the recipe. For e.g. window.recipe.myNewRecipe should always have `"id" :"myNewRecipe"` in `recipes.json`_
