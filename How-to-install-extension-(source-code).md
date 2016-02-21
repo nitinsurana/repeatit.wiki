@@ -1,6 +1,4 @@
-###([Video](https://www.youtube.com/watch?v=cnG9MnIIfjw))
-
-###Steps
+###Steps ([Video](https://www.youtube.com/watch?v=cnG9MnIIfjw))
 1. Clone this repo
 2. Visit `chrome://extensions` in Chrome
 3. Select `Developer Mode`
