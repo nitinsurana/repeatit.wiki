@@ -1,9 +1,7 @@
 ##Welcome to the RepeatIt wiki!
 
-1. How to install the extension in chrome (for first time users)
-2. How to update the extension to the latest version (existing users)
-3. How to report a bug
-4. Fix - Extension not working in `Chrome Incognito`
+1. How to report a bug
+2. Fix - Extension not working in `Chrome Incognito`
 
 
 ##Developers/Contributors :
