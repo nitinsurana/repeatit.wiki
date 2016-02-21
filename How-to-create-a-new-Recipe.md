@@ -7,4 +7,4 @@
 5. Click on "Reload" to reload the extension
 6. You should now see the new recipe in recipes list.
 
->NOTE - Make sure the `id` of the new entry matches with the global namespace of the recipe. For e.g. window.recipe.myNewRecipe should always have `"id" :"myNewRecipe"` in `recipes.json`
+>NOTE - Make sure the `id` of the new entry matches with the global namespace of the recipe. For e.g. window.recipe.myNewRecipe should always have `"id" :"myNewRecipe"` in `recipes.json` and mention `project` field for which project your recipe belongs expected values are `"ls"`, `"edulastic"` & `"glider"`.
