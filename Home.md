@@ -1,4 +1,4 @@
-##Welcome to the repeatit wiki!
+##Welcome to the RepeatIt wiki!
 
 1. How to install the extension in chrome (for first time users)
 2. How to update the extension to the latest version (existing users)
