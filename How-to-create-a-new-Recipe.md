@@ -11,3 +11,13 @@
 6. You should now see the new recipe in recipes list.
 
 >NOTE - Do not forget to mention `project` field for which project your recipe belongs expected values are `"ls"`, `"edulastic"` & `"glider"`.
+
+Options for new recipe entry in `recipes.json` :
+
+1. `id` (mandatory)
+2. `title` (mandatory)
+3. `description` (mandatory, keep it blank if not required)
+4. `type` (mandatory, possible values - parent, child)
+5. `version` (optional)
+6. `params` (optional)
+7. `children` (optional)
