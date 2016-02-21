@@ -1,5 +1,6 @@
-Watch youtube video 
+###([Video](https://www.youtube.com/watch?v=cnG9MnIIfjw))
 
+###Steps
 1. Clone this repo
 2. Visit `chrome://extensions` in Chrome
 3. Select `Developer Mode`
