@@ -1,6 +1,6 @@
 ##Recipe class the following properties/methods -
 
-###0. Steps (required)
+###1. Steps (required)
 
 Every recipe should have an array of selectors known as the steps. These are the steps that will be performed in the order of definition.
 
@@ -20,7 +20,7 @@ var steps = [
 ]
 ```
 
-###1. start(params) (optional)                       
+###2. start(params) (optional)                       
 #### should return $.Deferred();
 
 This method will be called before executing an recipe and should return a promise. Make necessary checks in this method to make sure the pre-requisites for the recipe are met and resolve the promise else reject the promise. In case of rejection, if a msg is sent it will be displayed to the user. This method will also be passed params, so necessary correction/modification in the steps should be done in this function.
@@ -43,6 +43,6 @@ return defer.promise();
 ```
 
 
-###2. stop (optional)
+###3. stop (optional)
 This method will be called after recipe is completed. Do necessary cleanup in this method.
 >NOTE - This method will not be called for recipes injected in other recipes.
