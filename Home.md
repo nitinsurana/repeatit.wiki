@@ -11,3 +11,4 @@
 3. [Recipe Class](https://github.com/nitinsurana/repeatit/wiki/Recipe-Class)
 4. [Types of Steps](https://github.com/nitinsurana/repeatit/wiki/Types-of-Steps)
 5. [How to install extension (source-code)](https://github.com/nitinsurana/repeatit/wiki/How-to-install-extension-(source-code))
+6. [Recipe params substitution functions](https://github.com/nitinsurana/repeatit/wiki/Inbuilt-string-substitution-functions)
