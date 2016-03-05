@@ -35,3 +35,6 @@ Will be replaced by the last 3 digits of the current timestamp. A value between 
 
 ###6. {randomString(5)}
 Will be replaced by a randomString upto 5 characters in length.
+
+###7. {browser}
+Will be replaced by the browser name the user is currently using.
